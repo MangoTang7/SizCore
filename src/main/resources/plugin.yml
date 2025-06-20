@@ -1,0 +1,10 @@
+name: MangoCore
+author: 千千,唐柒
+version: '${project.version}'
+main: vip.mango2.mangocore.MangoCore
+api-version: "1.13"
+softdepend:
+  - DragonCore
+  - Vault
+  - ProtocolLib
+  - PlayerPoints
